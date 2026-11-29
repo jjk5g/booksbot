@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T06:18:39+10:00",
+  "generated_at": "2026-11-30T05:42:09+10:00",
   "coverage": [
     "Gold Coast",
     "Tweed Coast",
@@ -25,123 +25,21 @@
       "sort_order": 10
     },
     {
-      "slug": "byron-wellness-festival-2026",
+      "slug": "christmas-carol-goes-wrong-hota-2026-12-01",
       "category": "event",
-      "event_type": "festival",
-      "region": "Byron Shire",
-      "locality": "Byron Bay",
-      "title": "Byron Wellness Festival 2026",
-      "summary": "Three-day festival of music, movement and wellness at Red Devil Park, 27–29 November.",
-      "body": "The official festival schedule begins at 4pm Friday and lists Sunday's final main-stage performance ending at 10pm. Saturday and Sunday programs include morning movement sessions, workshops and evening music. Check the organiser's timetable for individual sessions.",
-      "source_name": "Byron Wellness Festival",
-      "source_url": "https://byronwellnessfestival.com/schedule/",
-      "published_at": "2026-11-06T05:55:41+10:00",
-      "event_date": "2026-11-27T16:00:00+11:00",
-      "event_end_date": "2026-11-29T22:00:00+11:00",
-      "external_key": "byron-shire-byron-wellness-festival-2026",
-      "sort_order": 20
-    },
-    {
-      "slug": "mayors-christmas-carols-hota-2026-11-28-29",
-      "category": "event",
-      "event_type": "music",
+      "event_type": "culture",
       "region": "Gold Coast",
       "locality": "Surfers Paradise",
-      "title": "Mayor’s Christmas Carols at HOTA – 28–29 November",
-      "summary": "Two evenings of live Christmas performances at HOTA, 6–8:30pm each night; parklands screening available.",
-      "body": "City of Gold Coast confirms Mayor’s Christmas Carols at HOTA Outdoor Stage and Parklands on Saturday 28 and Sunday 29 November 2026. Main shows are 6pm–8:30pm each night, with Samantha Jade, Havana Brown and a fireworks finale. Outdoor Stage tickets have sold out, but the HOTA Parklands big-screen screening, food trucks and Ferris wheel entertainment are offered from 4pm. The stored date range covers two separate evening sessions, not a continuous event.",
-      "source_name": "City of Gold Coast – What's On",
-      "source_url": "https://www.whatsongoldcoast.au/All-events/Mayors-Christmas-Carols",
-      "published_at": "2026-11-23T05:50:16+10:00",
-      "event_date": "2026-11-28T18:00:00+10:00",
-      "event_end_date": "2026-11-29T20:30:00+10:00",
-      "external_key": "goldcoast-mayors-christmas-carols-20261128-29",
-      "sort_order": 30
-    },
-    {
-      "slug": "hota-farmers-artisan-market-2026-11-29",
-      "category": "event",
-      "event_type": "market",
-      "region": "Gold Coast",
-      "locality": "Surfers Paradise",
-      "title": "HOTA Farmers and Artisan Market – 29 November",
-      "summary": "Sunday morning farmers and makers market in the HOTA precinct, 6–11:30am.",
-      "body": "City of Gold Coast lists the HOTA Farmers and Artisan Market for Sunday 29 November 2026, 6am to 11:30am, in the HOTA precinct. The market features local produce, artisan stalls and food.",
-      "source_name": "City of Gold Coast – What's On",
-      "source_url": "https://www.whatsongoldcoast.au/All-events/HOTA-Farmers-and-Artisan-Market-60deb811cdcec11c46c40065",
-      "published_at": "2026-11-23T05:50:16+10:00",
-      "event_date": "2026-11-29T06:00:00+10:00",
-      "event_end_date": "2026-11-29T11:30:00+10:00",
-      "external_key": "goldcoast-hota-farmers-artisan-20261129",
-      "sort_order": 40
-    },
-    {
-      "slug": "tweed-heads-market-2026-11-29",
-      "category": "event",
-      "event_type": "market",
-      "region": "Tweed Coast",
-      "locality": "Tweed Heads",
-      "title": "Tweed Heads Market – 29 November",
-      "summary": "Sunday produce, craft and food market at Recreation Street Park from 7am.",
-      "body": "Official destination site Visit The Tweed lists the Tweed Heads Market on Sunday 29 November 2026 from 7am, at Recreation Street Park. The description mentions produce, handmade items, food stalls, a playground and Men's Shed crafts. The listing has conflicting end-time fields, so the closing time is not asserted here.",
-      "source_name": "Visit The Tweed",
-      "source_url": "https://www.visitthetweed.com.au/event/tweed-heads-market-6/",
-      "published_at": "2026-11-23T05:50:16+10:00",
-      "event_date": "2026-11-29T07:00:00+11:00",
-      "event_end_date": "2026-11-29T13:00:00+11:00",
-      "external_key": "visit-tweed-tweed-heads-market-20261129",
-      "sort_order": 50
-    },
-    {
-      "slug": "kingy-body-board-club-2026-11-29",
-      "category": "event",
-      "event_type": "surf",
-      "region": "Tweed Coast",
-      "locality": "Kingscliff",
-      "title": "Kingy Body Board Club – 29 November",
-      "summary": "Community bodyboarding meet at the Kingscliff rockwall.",
-      "body": "Visit The Tweed lists the 7–8am session. The group welcomes different skill levels; check the organiser for conditions and updates.",
-      "source_name": "Visit The Tweed",
-      "source_url": "https://www.visitthetweed.com.au/event/kingy-body-board-club-4/",
+      "title": "Christmas Carol Goes Wrong",
+      "summary": "A festive stage comedy at HOTA's Theatre 1.",
+      "body": "Mischief's theatrical comedy runs across multiple performances from 1 to 12 December. The venue lists a running time of 2 hours 20 minutes including interval; see its schedule for individual sessions.",
+      "source_name": "HOTA",
+      "source_url": "https://hota.com.au/events/christmas-carol-goes-wrong",
       "published_at": null,
-      "event_date": "2026-11-29T07:00:00+11:00",
-      "event_end_date": "2026-11-29T08:00:00+11:00",
-      "external_key": "kingy-body-board-club-2026-11-29",
-      "sort_order": 60
-    },
-    {
-      "slug": "coastal-markets-burleigh-2026-11-29",
-      "category": "event",
-      "event_type": "market",
-      "region": "Gold Coast",
-      "locality": "Burleigh Heads",
-      "title": "The Coastal Markets – Burleigh Heads",
-      "summary": "Beachfront artisan market scheduled for Sunday 29 November from 8am.",
-      "body": "The Coastal Markets are scheduled for Burleigh Heads on Sunday 29 November 2026 from 8am. The official Gold Coast events listing describes handmade and artisan stalls at the beachfront market; the closing time was not independently confirmed.",
-      "source_name": "What's On Gold Coast / City of Gold Coast",
-      "source_url": "https://www.whatsongoldcoast.au/All-events/The-Coastal-Markets-Burleigh-Heads",
-      "published_at": "2026-11-11T05:35:38+10:00",
-      "event_date": "2026-11-29T08:00:00+10:00",
-      "event_end_date": "2026-11-29T14:00:00+10:00",
-      "external_key": "costacams-coastal-markets-burleigh-2026-11-29",
-      "sort_order": 70
-    },
-    {
-      "slug": "mood-swing-chevy-bass-brunswick-2026-11-29",
-      "category": "event",
-      "event_type": "music",
-      "region": "Byron Shire",
-      "locality": "Brunswick Heads",
-      "title": "Mood Swing & Chevy Bass at Hotel Brunswick",
-      "summary": "Free all-ages Sunday live electronic-funk performance, 4–8pm.",
-      "body": "Hotel Brunswick's official gig guide lists Mood Swing & Chevy Bass on Sunday 29 November 2026, from 4pm to 8pm. The duo performs live bass, funk, disco and house, with multi-instrumental staging. Free entry; all ages.",
-      "source_name": "Hotel Brunswick",
-      "source_url": "https://hotelbrunswick.com.au/event/mood-swing-chevy-bass-3/",
-      "published_at": "2026-11-23T05:50:16+10:00",
-      "event_date": "2026-11-29T16:00:00+11:00",
-      "event_end_date": "2026-11-29T20:00:00+11:00",
-      "external_key": "hotel-brunswick-mood-swing-chevy-bass-20261129",
-      "sort_order": 80
+      "event_date": "2026-12-01",
+      "event_end_date": "2026-12-12",
+      "external_key": "christmas-carol-goes-wrong-hota-2026-12-01",
+      "sort_order": 20
     },
     {
       "slug": "surfers-paradise-beachfront-markets-2026-12-02",
@@ -158,7 +56,7 @@
       "event_date": "2026-12-02T16:00:00+10:00",
       "event_end_date": "2026-12-02T21:00:00+10:00",
       "external_key": "surfers-paradise-beachfront-markets-2026-12-02",
-      "sort_order": 90
+      "sort_order": 30
     },
     {
       "slug": "a-very-cheeky-christmas-brunswick-2026-12-03",
@@ -175,7 +73,7 @@
       "event_date": "2026-12-03",
       "event_end_date": "2026-12-20",
       "external_key": "a-very-cheeky-christmas-brunswick-2026-12-03",
-      "sort_order": 100
+      "sort_order": 40
     },
     {
       "slug": "north-burleigh-carols-2026-12-03",
@@ -192,7 +90,7 @@
       "event_date": "2026-12-03T16:00:00+10:00",
       "event_end_date": "2026-12-03T20:00:00+10:00",
       "external_key": "north-burleigh-carols-2026-12-03",
-      "sort_order": 110
+      "sort_order": 50
     },
     {
       "slug": "jason-delphin-hotel-brunswick-2026-12-03",
@@ -209,7 +107,7 @@
       "event_date": "2026-12-03T18:00:00+11:00",
       "event_end_date": "2026-12-03T20:30:00+11:00",
       "external_key": "jason-delphin-hotel-brunswick-2026-12-03",
-      "sort_order": 120
+      "sort_order": 60
     },
     {
       "slug": "ministry-of-sound-summer-dance-hota-2026-12-04",
@@ -226,7 +124,7 @@
       "event_date": "2026-12-04T16:00:00+10:00",
       "event_end_date": "2026-12-04T22:00:00+10:00",
       "external_key": "goldcoast-ministry-of-sound-hota-20261204",
-      "sort_order": 130
+      "sort_order": 70
     },
     {
       "slug": "karnivool-brunswick-2026-12-04",
@@ -243,7 +141,7 @@
       "event_date": "2026-12-04T18:00:00+11:00",
       "event_end_date": null,
       "external_key": "karnivool-brunswick-2026-12-04",
-      "sort_order": 140
+      "sort_order": 80
     },
     {
       "slug": "supercheeze-twin-towns-2026-12-04",
@@ -260,7 +158,7 @@
       "event_date": "2026-12-04T21:00:00+11:00",
       "event_end_date": null,
       "external_key": "supercheeze-twin-towns-2026-12-04",
-      "sort_order": 150
+      "sort_order": 90
     },
     {
       "slug": "brunswick-heads-market-2026-12-05",
@@ -277,7 +175,7 @@
       "event_date": "2026-12-05",
       "event_end_date": null,
       "external_key": "brunswick-heads-market-2026-12-05",
-      "sort_order": 160
+      "sort_order": 100
     },
     {
       "slug": "powderfinger-silverchair-tribute-kingscliff-2026-12-05",
@@ -294,7 +192,7 @@
       "event_date": "2026-12-05",
       "event_end_date": null,
       "external_key": "powderfinger-silverchair-tribute-kingscliff-2026-12-05",
-      "sort_order": 170
+      "sort_order": 110
     },
     {
       "slug": "hockey-one-finals-labrador-2026-12-05",
@@ -311,7 +209,24 @@
       "event_date": "2026-12-05",
       "event_end_date": "2026-12-06",
       "external_key": "hockey-one-finals-labrador-2026-12-05",
-      "sort_order": 180
+      "sort_order": 120
+    },
+    {
+      "slug": "burleigh-market-2026-12-05",
+      "category": "event",
+      "event_type": "market",
+      "region": "Gold Coast",
+      "locality": "Burleigh Heads",
+      "title": "Burleigh Market – 5 December",
+      "summary": "Saturday farmers market with local produce, crafts and music.",
+      "body": "The city calendar lists the 5 December edition starting at 7am. Shop for fresh food, plants and handmade goods while listening to local performers.",
+      "source_name": "City of Gold Coast – What's On",
+      "source_url": "https://www.whatsongoldcoast.au/All-events/Burleigh-Market",
+      "published_at": null,
+      "event_date": "2026-12-05T07:00:00+10:00",
+      "event_end_date": null,
+      "external_key": "burleigh-market-2026-12-05",
+      "sort_order": 130
     },
     {
       "slug": "queensland-interbranch-championships-2026-12-05-06",
@@ -328,7 +243,7 @@
       "event_date": "2026-12-05T08:00:00+10:00",
       "event_end_date": "2026-12-06T17:00:00+10:00",
       "external_key": "queensland-interbranch-championships-2026-12-05-06",
-      "sort_order": 190
+      "sort_order": 140
     },
     {
       "slug": "cape-byron-lighthouse-125th-birthday-2026-12-05",
@@ -345,7 +260,7 @@
       "event_date": "2026-12-05T08:00:00+11:00",
       "event_end_date": "2026-12-05T14:00:00+11:00",
       "external_key": "cape-byron-lighthouse-125th-birthday-2026-12-05",
-      "sort_order": 200
+      "sort_order": 150
     },
     {
       "slug": "tugun-lights-up-2026-12-05",
@@ -362,7 +277,7 @@
       "event_date": "2026-12-05T16:00:00+10:00",
       "event_end_date": "2026-12-05T20:00:00+10:00",
       "external_key": "tugun-lights-up-2026-12-05",
-      "sort_order": 210
+      "sort_order": 160
     },
     {
       "slug": "byron-twilight-market-2026-12-05",
@@ -379,7 +294,7 @@
       "event_date": "2026-12-05T16:00:00+11:00",
       "event_end_date": "2026-12-05T21:00:00+11:00",
       "external_key": "byron-twilight-market-2026-12-05",
-      "sort_order": 220
+      "sort_order": 170
     },
     {
       "slug": "skegss-beach-hotel-2026-12-05",
@@ -396,7 +311,7 @@
       "event_date": "2026-12-05T19:00:00+11:00",
       "event_end_date": null,
       "external_key": "skegss-beach-hotel-2026-12-05",
-      "sort_order": 230
+      "sort_order": 180
     },
     {
       "slug": "fischer-z-tweed-2026-12-05",
@@ -413,7 +328,7 @@
       "event_date": "2026-12-05T21:00:00+11:00",
       "event_end_date": null,
       "external_key": "fischer-z-tweed-2026-12-05",
-      "sort_order": 240
+      "sort_order": 190
     },
     {
       "slug": "runes-twin-towns-2026-12-05",
@@ -430,7 +345,24 @@
       "event_date": "2026-12-05T21:00:00+11:00",
       "event_end_date": null,
       "external_key": "runes-twin-towns-2026-12-05",
-      "sort_order": 250
+      "sort_order": 200
+    },
+    {
+      "slug": "goldcoast-hota-farmers-artisan-20261206",
+      "category": "event",
+      "event_type": "market",
+      "region": "Gold Coast",
+      "locality": "Surfers Paradise",
+      "title": "HOTA Farmers and Artisan Market – 6 December",
+      "summary": "Sunday market beside Evandale Lake with local produce and makers.",
+      "body": "The operator lists weekly Sunday trading from 6am to 11:30am at 135 Bundall Road. Check its social channels for any changes.",
+      "source_name": "Goodwill Projects – HOTA Markets",
+      "source_url": "https://goodwillprojects.com.au/markets/hota/",
+      "published_at": null,
+      "event_date": "2026-12-06T06:00:00+10:00",
+      "event_end_date": "2026-12-06T11:30:00+10:00",
+      "external_key": "goldcoast-hota-farmers-artisan-20261206",
+      "sort_order": 210
     },
     {
       "slug": "pottsville-beach-market-2026-12-06",
@@ -447,7 +379,7 @@
       "event_date": "2026-12-06T07:00:00+11:00",
       "event_end_date": "2026-12-06T13:00:00+11:00",
       "external_key": "pottsville-beach-market-2026-12-06",
-      "sort_order": 260
+      "sort_order": 220
     },
     {
       "slug": "tweed-heads-market-2026-12-06",
@@ -464,7 +396,7 @@
       "event_date": "2026-12-06T07:00:00+11:00",
       "event_end_date": "2026-12-06T13:00:00+11:00",
       "external_key": "tweed-heads-market-2026-12-06",
-      "sort_order": 270
+      "sort_order": 230
     },
     {
       "slug": "coastal-markets-broadbeach-2026-12-06",
@@ -481,7 +413,7 @@
       "event_date": "2026-12-06T08:00:00+10:00",
       "event_end_date": "2026-12-06T14:00:00+10:00",
       "external_key": "coastal-markets-broadbeach-2026-12-06",
-      "sort_order": 280
+      "sort_order": 240
     },
     {
       "slug": "byron-community-market-2026-12-06",
@@ -498,7 +430,7 @@
       "event_date": "2026-12-06T08:00:00+11:00",
       "event_end_date": "2026-12-06T14:00:00+11:00",
       "external_key": "costacams-byron-community-market-2026-12-06",
-      "sort_order": 290
+      "sort_order": 250
     },
     {
       "slug": "lets-go-surfing-currumbin-2026-12-06",
@@ -515,7 +447,7 @@
       "event_date": "2026-12-06T08:30:00+10:00",
       "event_end_date": "2026-12-06T13:30:00+10:00",
       "external_key": "lets-go-surfing-currumbin-2026-12-06",
-      "sort_order": 300
+      "sort_order": 260
     },
     {
       "slug": "tweed-christmas-gala-community-carols-2026-12-06",
@@ -532,7 +464,7 @@
       "event_date": "2026-12-06T14:30:00+11:00",
       "event_end_date": "2026-12-06T16:30:00+11:00",
       "external_key": "visit-tweed-christmas-gala-carols-20261206",
-      "sort_order": 310
+      "sort_order": 270
     },
     {
       "slug": "alicia-street-christmas-fair-2026-12-06",
@@ -549,7 +481,7 @@
       "event_date": "2026-12-06T16:30:00+10:00",
       "event_end_date": "2026-12-06T19:30:00+10:00",
       "external_key": "alicia-street-christmas-fair-2026-12-06",
-      "sort_order": 320
+      "sort_order": 280
     },
     {
       "slug": "surfers-christmas-flicks-fireworks-2026-12-06",
@@ -566,7 +498,7 @@
       "event_date": "2026-12-06T19:00:00+10:00",
       "event_end_date": "2026-12-06T20:30:00+10:00",
       "external_key": "goldcoast-surfers-christmas-flicks-20261206",
-      "sort_order": 330
+      "sort_order": 290
     },
     {
       "slug": "dizzee-rascal-beach-hotel-2026-12-06",
@@ -583,7 +515,7 @@
       "event_date": "2026-12-06T19:00:00+11:00",
       "event_end_date": null,
       "external_key": "dizzee-rascal-beach-hotel-2026-12-06",
-      "sort_order": 340
+      "sort_order": 300
     },
     {
       "slug": "back-to-tivoli-tweed-2026-12-08",
@@ -600,7 +532,7 @@
       "event_date": "2026-12-08T12:00:00+11:00",
       "event_end_date": null,
       "external_key": "back-to-tivoli-tweed-2026-12-08",
-      "sort_order": 350
+      "sort_order": 310
     },
     {
       "slug": "miami-horror-brunswick-2026-12-11",
@@ -617,7 +549,7 @@
       "event_date": "2026-12-11T18:00:00+11:00",
       "event_end_date": null,
       "external_key": "miami-horror-brunswick-2026-12-11",
-      "sort_order": 360
+      "sort_order": 320
     },
     {
       "slug": "one-voice-twin-towns-2026-12-11",
@@ -634,7 +566,7 @@
       "event_date": "2026-12-11T21:00:00+11:00",
       "event_end_date": null,
       "external_key": "one-voice-twin-towns-2026-12-11",
-      "sort_order": 370
+      "sort_order": 330
     },
     {
       "slug": "kingscliff-lions-beachside-market-2026-12-12",
@@ -651,7 +583,24 @@
       "event_date": "2026-12-12T08:00:00+11:00",
       "event_end_date": "2026-12-12T13:00:00+11:00",
       "external_key": "kingscliff-lions-beachside-market-2026-12-12",
-      "sort_order": 380
+      "sort_order": 340
+    },
+    {
+      "slug": "byron-ballet-wizard-of-oz-2026-12-12",
+      "category": "event",
+      "event_type": "culture",
+      "region": "Byron Shire",
+      "locality": "Byron Bay",
+      "title": "Byron Bay Open Day Concert – Wizard of Oz",
+      "summary": "Local ballet school presents two performances at Byron Theatre.",
+      "body": "The programme includes Wizard of Oz and a showcase of dance styles. Sessions are at 1:30pm and 6:30pm; finish times are provisional.",
+      "source_name": "Byron Theatre – Byron Community Centre",
+      "source_url": "https://www.byroncentre.com.au/theatre-events/byron-bay-open-day-concert-2026",
+      "published_at": null,
+      "event_date": "2026-12-12T13:30:00+11:00",
+      "event_end_date": null,
+      "external_key": "byron-ballet-wizard-of-oz-2026-12-12",
+      "sort_order": 350
     },
     {
       "slug": "broadwater-christmas-twilight-2026-12-12",
@@ -668,7 +617,7 @@
       "event_date": "2026-12-12T15:00:00+10:00",
       "event_end_date": "2026-12-12T21:00:00+10:00",
       "external_key": "costacams-broadwater-christmas-twilight-2026-12-12",
-      "sort_order": 390
+      "sort_order": 360
     },
     {
       "slug": "brunsmas-hotel-brunswick-2026-12-12",
@@ -685,7 +634,7 @@
       "event_date": "2026-12-12T15:00:00+11:00",
       "event_end_date": "2026-12-12T22:00:00+11:00",
       "external_key": "brunsmas-hotel-brunswick-2026-12-12",
-      "sort_order": 400
+      "sort_order": 370
     },
     {
       "slug": "movies-elf-burleigh-2026-12-12",
@@ -702,7 +651,41 @@
       "event_date": "2026-12-12T17:00:00+10:00",
       "event_end_date": "2026-12-12T20:30:00+10:00",
       "external_key": "movies-elf-burleigh-2026-12-12",
-      "sort_order": 410
+      "sort_order": 380
+    },
+    {
+      "slug": "duelling-pianos-kingscliff-2026-12-12",
+      "category": "event",
+      "event_type": "music",
+      "region": "Tweed Coast",
+      "locality": "Kingscliff",
+      "title": "Duelling Pianos",
+      "summary": "Interactive live piano show at the beachfront hotel.",
+      "body": "Bodhi Acton and Mitchell Dormer perform audience-requested songs. Doors open at 5pm; the venue describes the ticketed event as standing-room only.",
+      "source_name": "Kingscliff Beach Hotel",
+      "source_url": "https://kingscliffbeachhotel.com.au/whatson/duelling-pianos/",
+      "published_at": null,
+      "event_date": "2026-12-12T17:00:00+11:00",
+      "event_end_date": null,
+      "external_key": "duelling-pianos-kingscliff-2026-12-12",
+      "sort_order": 390
+    },
+    {
+      "slug": "hunter-boswell-duo-twin-towns-2026-12-12",
+      "category": "event",
+      "event_type": "music",
+      "region": "Tweed Coast",
+      "locality": "Tweed Heads",
+      "title": "Hunter Boswell Duo at Twin Towns",
+      "summary": "Free live duo performance at The Stage.",
+      "body": "The venue lists 4pm Queensland time, equivalent to 5pm local NSW time. The Stage is an adults-only area.",
+      "source_name": "Twin Towns",
+      "source_url": "https://twintowns.com.au/events/hunter-boswell-duo/",
+      "published_at": null,
+      "event_date": "2026-12-12T17:00:00+11:00",
+      "event_end_date": null,
+      "external_key": "hunter-boswell-duo-twin-towns-2026-12-12",
+      "sort_order": 400
     },
     {
       "slug": "pottsville-festive-supper-session-2026-12-12",
@@ -719,7 +702,7 @@
       "event_date": "2026-12-12T18:00:00+11:00",
       "event_end_date": "2026-12-12T21:00:00+11:00",
       "external_key": "visit-tweed-pottsville-supper-festive-20261212",
-      "sort_order": 420
+      "sort_order": 410
     },
     {
       "slug": "hermitude-byron-2026-12-12",
@@ -736,6 +719,23 @@
       "event_date": "2026-12-12T20:00:00+11:00",
       "event_end_date": null,
       "external_key": "hermitude-byron-2026-12-12",
+      "sort_order": 420
+    },
+    {
+      "slug": "once-upon-a-time-byron-2026-12-13",
+      "category": "event",
+      "event_type": "culture",
+      "region": "Byron Shire",
+      "locality": "Byron Bay",
+      "title": "Once Upon A Time",
+      "summary": "Encore Performance Studio's annual dance concert.",
+      "body": "Two separate performances run 11am–1:30pm and 5pm–7:30pm at Byron Theatre, inspired by fairytales and familiar stories.",
+      "source_name": "Byron Theatre – Byron Community Centre",
+      "source_url": "https://www.byroncentre.com.au/theatre-events/once-upon-a-time",
+      "published_at": null,
+      "event_date": "2026-12-13T11:00:00+11:00",
+      "event_end_date": "2026-12-13T19:30:00+11:00",
+      "external_key": "once-upon-a-time-byron-2026-12-13",
       "sort_order": 430
     },
     {
@@ -824,6 +824,23 @@
       "sort_order": 480
     },
     {
+      "slug": "noel-byron-theatre-2026-12-17",
+      "category": "event",
+      "event_type": "music",
+      "region": "Byron Shire",
+      "locality": "Byron Bay",
+      "title": "NOËL – A Christmas Concert",
+      "summary": "Christmas music with vocals, harp and piano.",
+      "body": "Madeleine Eliza and Margaret Curtis perform on 17 and 18 December. The venue lists the first show at 7:30pm, finishing at 8:30pm; consult the box office for each session.",
+      "source_name": "Byron Theatre – Byron Community Centre",
+      "source_url": "https://www.byroncentre.com.au/theatre-events/noel",
+      "published_at": null,
+      "event_date": "2026-12-17",
+      "event_end_date": "2026-12-18",
+      "external_key": "noel-byron-theatre-2026-12-17",
+      "sort_order": 490
+    },
+    {
       "slug": "kingscliff-weekend-before-christmas-2026-12-18",
       "category": "event",
       "event_type": "music",
@@ -838,7 +855,41 @@
       "event_date": "2026-12-18",
       "event_end_date": "2026-12-20",
       "external_key": "kingscliff-weekend-before-christmas-2026-12-18",
-      "sort_order": 490
+      "sort_order": 500
+    },
+    {
+      "slug": "hota-christmas-twilight-market-2026-12-19",
+      "category": "event",
+      "event_type": "market",
+      "region": "Gold Coast",
+      "locality": "Surfers Paradise",
+      "title": "HOTA Christmas Twilight Market",
+      "summary": "Special festive evening market in the HOTA precinct.",
+      "body": "The market operator confirms Saturday 19 December from 4pm to 9pm at 135 Bundall Road. Check the operator's updates before travelling.",
+      "source_name": "Goodwill Projects – HOTA Markets",
+      "source_url": "https://goodwillprojects.com.au/markets/hota/",
+      "published_at": null,
+      "event_date": "2026-12-19T16:00:00+10:00",
+      "event_end_date": "2026-12-19T21:00:00+10:00",
+      "external_key": "hota-christmas-twilight-market-2026-12-19",
+      "sort_order": 510
+    },
+    {
+      "slug": "aware-byron-theatre-2026-12-19",
+      "category": "event",
+      "event_type": "music",
+      "region": "Byron Shire",
+      "locality": "Byron Bay",
+      "title": "AWARË – Australia Tour",
+      "summary": "Immersive live music at Byron Theatre.",
+      "body": "The final stop of the Australian tour combines acoustic instrumentation, electronic textures and improvisation. Doors open at 6pm; performance starts at 7pm.",
+      "source_name": "Byron Theatre – Byron Community Centre",
+      "source_url": "https://www.byroncentre.com.au/theatre-events/aware",
+      "published_at": null,
+      "event_date": "2026-12-19T19:00:00+11:00",
+      "event_end_date": "2026-12-19T22:00:00+11:00",
+      "external_key": "aware-byron-theatre-2026-12-19",
+      "sort_order": 520
     },
     {
       "slug": "ross-wilson-twin-towns-2026-12-19",
@@ -855,7 +906,7 @@
       "event_date": "2026-12-19T21:00:00+11:00",
       "event_end_date": null,
       "external_key": "ross-wilson-twin-towns-2026-12-19",
-      "sort_order": 500
+      "sort_order": 530
     },
     {
       "slug": "pottsville-beach-market-2026-12-20",
@@ -872,7 +923,7 @@
       "event_date": "2026-12-20T07:00:00+11:00",
       "event_end_date": "2026-12-20T13:00:00+11:00",
       "external_key": "pottsville-beach-market-2026-12-20",
-      "sort_order": 510
+      "sort_order": 540
     },
     {
       "slug": "mini-marketeers-hota-2026-12-20",
@@ -889,7 +940,7 @@
       "event_date": "2026-12-20T09:00:00+10:00",
       "event_end_date": "2026-12-20T12:00:00+10:00",
       "external_key": "gold-coast-mini-marketeers-hota-2026-12-20",
-      "sort_order": 520
+      "sort_order": 550
     },
     {
       "slug": "surfers-christmas-flicks-fireworks-2026-12-20",
@@ -906,7 +957,7 @@
       "event_date": "2026-12-20T19:00:00+10:00",
       "event_end_date": "2026-12-20T20:30:00+10:00",
       "external_key": "surfers-christmas-flicks-fireworks-2026-12-20",
-      "sort_order": 530
+      "sort_order": 560
     },
     {
       "slug": "luude-beach-hotel-2026-12-26",
@@ -923,7 +974,41 @@
       "event_date": "2026-12-26T20:00:00+11:00",
       "event_end_date": null,
       "external_key": "luude-beach-hotel-2026-12-26",
-      "sort_order": 540
+      "sort_order": 570
+    },
+    {
+      "slug": "coastal-markets-burleigh-2026-12-27",
+      "category": "event",
+      "event_type": "market",
+      "region": "Gold Coast",
+      "locality": "Burleigh Heads",
+      "title": "The Coastal Markets – Burleigh Heads, 27 December",
+      "summary": "Free beachfront artisan market with local design and handmade goods.",
+      "body": "The city lists the December edition on Sunday 27 December from 8am. Browse fashion, gifts, art and homewares along the beachfront.",
+      "source_name": "City of Gold Coast – What's On",
+      "source_url": "https://www.whatsongoldcoast.au/All-events/The-Coastal-Markets-Burleigh-Heads",
+      "published_at": null,
+      "event_date": "2026-12-27T08:00:00+10:00",
+      "event_end_date": null,
+      "external_key": "coastal-markets-burleigh-2026-12-27",
+      "sort_order": 580
+    },
+    {
+      "slug": "ibiza-on-the-coast-kingscliff-2026-12-27",
+      "category": "event",
+      "event_type": "music",
+      "region": "Tweed Coast",
+      "locality": "Kingscliff",
+      "title": "Ibiza on the Coast",
+      "summary": "Beachside dance music event headlined by Mark Dynamix.",
+      "body": "The venue confirms 27 December from 5pm, with house classics, live performers and supporting DJs. End time is not fixed in the venue listing.",
+      "source_name": "Kingscliff Beach Hotel",
+      "source_url": "https://kingscliffbeachhotel.com.au/whatson/ibiza-on-the-gold-coast/",
+      "published_at": null,
+      "event_date": "2026-12-27T17:00:00+11:00",
+      "event_end_date": null,
+      "external_key": "ibiza-on-the-coast-kingscliff-2026-12-27",
+      "sort_order": 590
     },
     {
       "slug": "bag-raiders-beach-hotel-2026-12-30",
@@ -940,7 +1025,7 @@
       "event_date": "2026-12-30T20:30:00+11:00",
       "event_end_date": null,
       "external_key": "bag-raiders-beach-hotel-2026-12-30",
-      "sort_order": 550
+      "sort_order": 600
     },
     {
       "slug": "miami-twilight-nye-2026-12-31",
@@ -957,7 +1042,7 @@
       "event_date": "2026-12-31T16:00:00+10:00",
       "event_end_date": "2026-12-31T20:00:00+10:00",
       "external_key": "miami-twilight-nye-2026-12-31",
-      "sort_order": 560
+      "sort_order": 610
     },
     {
       "slug": "soul-street-byron-2026-12-31",
@@ -974,7 +1059,41 @@
       "event_date": "2026-12-31T16:00:00+11:00",
       "event_end_date": "2027-01-01T00:00:00+11:00",
       "external_key": "soul-street-byron-2026-12-31",
-      "sort_order": 570
+      "sort_order": 620
+    },
+    {
+      "slug": "hotel-brunswick-nye-19-twenty-2026-12-31",
+      "category": "event",
+      "event_type": "music",
+      "region": "Byron Shire",
+      "locality": "Brunswick Heads",
+      "title": "NYE featuring 19-Twenty & more",
+      "summary": "New Year's Eve blues and roots concert in Brunswick Heads.",
+      "body": "19-Twenty headline alongside Sunday Lemonade, The Whiskeys and Dan Hannaford. The venue confirms doors at 6pm and midnight finish.",
+      "source_name": "Hotel Brunswick",
+      "source_url": "https://hotelbrunswick.com.au/event/nye-ft-19-twenty-more/",
+      "published_at": null,
+      "event_date": "2026-12-31T18:00:00+11:00",
+      "event_end_date": "2027-01-01T00:00:00+11:00",
+      "external_key": "hotel-brunswick-nye-19-twenty-2026-12-31",
+      "sort_order": 630
+    },
+    {
+      "slug": "twin-towns-nye-2026-12-31",
+      "category": "event",
+      "event_type": "music",
+      "region": "Tweed Coast",
+      "locality": "Tweed Heads",
+      "title": "New Year's Eve at Twin Towns",
+      "summary": "Live music and two New Year countdowns on the Queensland–NSW border.",
+      "body": "Phoenix Rising starts at 5:30pm Queensland time (6:30pm NSW), followed by Abby Skye Band at 10pm Queensland time. Fireworks at 8pm and 11pm Queensland time are scheduled subject to final approval.",
+      "source_name": "Twin Towns",
+      "source_url": "https://twintowns.com.au/new-years-eve/",
+      "published_at": null,
+      "event_date": "2026-12-31T18:30:00+11:00",
+      "event_end_date": null,
+      "external_key": "twin-towns-nye-2026-12-31",
+      "sort_order": 640
     },
     {
       "slug": "coolangatta-nye-fireworks-2026-12-31",
@@ -991,7 +1110,7 @@
       "event_date": "2026-12-31T20:00:00+10:00",
       "event_end_date": "2027-01-01T00:15:00+10:00",
       "external_key": "coolangatta-nye-fireworks-2026-12-31",
-      "sort_order": 580
+      "sort_order": 650
     },
     {
       "slug": "surfers-paradise-nye-fireworks-2026-12-31",
@@ -1008,7 +1127,7 @@
       "event_date": "2026-12-31T20:00:00+10:00",
       "event_end_date": "2027-01-01T00:15:00+10:00",
       "external_key": "surfers-paradise-nye-fireworks-2026-12-31",
-      "sort_order": 590
+      "sort_order": 660
     },
     {
       "slug": "broadbeach-nye-fireworks-2026-12-31",
@@ -1025,7 +1144,24 @@
       "event_date": "2026-12-31T20:00:00+10:00",
       "event_end_date": "2027-01-01T00:15:00+10:00",
       "external_key": "broadbeach-nye-fireworks-2026-12-31",
-      "sort_order": 600
+      "sort_order": 670
+    },
+    {
+      "slug": "currumbin-gift-palm-beach-2027-01-02",
+      "category": "event",
+      "event_type": "sport",
+      "region": "Gold Coast",
+      "locality": "Palm Beach",
+      "title": "Currumbin Gift",
+      "summary": "Sprint racing and community entertainment at Salk Oval.",
+      "body": "The free event includes men's and women's 120m showcase races, additional distances, food and community stalls at Palm Beach Currumbin Sports Club. Athlete nominations close on 13 December.",
+      "source_name": "City of Gold Coast – What's On",
+      "source_url": "https://www.whatsongoldcoast.au/All-events/Currumbin-Gift",
+      "published_at": null,
+      "event_date": "2027-01-02T08:00:00+10:00",
+      "event_end_date": "2027-01-02T18:00:00+10:00",
+      "external_key": "currumbin-gift-palm-beach-2027-01-02",
+      "sort_order": 680
     },
     {
       "slug": "world-club-championship-snapper-2027-02-12",
@@ -1042,7 +1178,7 @@
       "event_date": "2027-02-12",
       "event_end_date": "2027-02-14",
       "external_key": "world-club-championship-snapper-2027-02-12",
-      "sort_order": 610
+      "sort_order": 690
     },
     {
       "slug": "gold-coast-open-burleigh-2027-02-17",
@@ -1059,7 +1195,24 @@
       "event_date": "2027-02-17",
       "event_end_date": "2027-02-21",
       "external_key": "gold-coast-open-burleigh-2027-02-17",
-      "sort_order": 620
+      "sort_order": 700
+    },
+    {
+      "slug": "abb-grand-final-burleigh-2027-03-13",
+      "category": "event",
+      "event_type": "surf",
+      "region": "Gold Coast",
+      "locality": "Burleigh Heads",
+      "title": "Australian Boardriders Battle Grand Final 2027",
+      "summary": "National club surfing finals return to Burleigh Heads on 13–14 March.",
+      "body": "Surfing Australia confirmed the dates on 9 November. The event brings together qualifying boardriders clubs; daily competition times have not been specified.",
+      "source_name": "Surfing Australia",
+      "source_url": "https://surfingaustralia.com/award-winning-nrma-insurance-australian-boardriders-battle-grand-final-returns-for-2027/",
+      "published_at": "2026-11-09",
+      "event_date": "2027-03-13",
+      "event_end_date": "2027-03-14",
+      "external_key": "abb-grand-final-burleigh-2027-03-13",
+      "sort_order": 710
     },
     {
       "slug": "byron-schoolies-extended-surf-patrols-2026-11-27",
@@ -1076,7 +1229,7 @@
       "event_date": null,
       "event_end_date": null,
       "external_key": "byron-schoolies-extended-surf-patrols-2026-11-27",
-      "sort_order": 630
+      "sort_order": 720
     },
     {
       "slug": "salt-casuarina-beach-access-closures-2026-11-26",
@@ -1093,7 +1246,7 @@
       "event_date": null,
       "event_end_date": null,
       "external_key": "salt-casuarina-beach-access-closures-2026-11-26",
-      "sort_order": 640
+      "sort_order": 730
     },
     {
       "slug": "new-brighton-dune-restoration-2026-11-25",
@@ -1110,7 +1263,7 @@
       "event_date": null,
       "event_end_date": null,
       "external_key": "new-brighton-dune-restoration-2026-11-25",
-      "sort_order": 650
+      "sort_order": 740
     },
     {
       "slug": "tallebudgera-creek-drowning-2026-11-23",
@@ -1127,7 +1280,7 @@
       "event_date": null,
       "event_end_date": null,
       "external_key": "abc-tallebudgera-creek-drowning-20261123",
-      "sort_order": 660
+      "sort_order": 750
     },
     {
       "slug": "gold-coast-bull-shark-seasonal-research-2026-11-24",
@@ -1144,7 +1297,7 @@
       "event_date": null,
       "event_end_date": null,
       "external_key": "gold-coast-bull-shark-seasonal-research-2026-11-24",
-      "sort_order": 670
+      "sort_order": 760
     },
     {
       "slug": "surfers-paradise-schoolies-public-safety-2026-11-22",
@@ -1161,7 +1314,7 @@
       "event_date": null,
       "event_end_date": null,
       "external_key": "surfers-paradise-schoolies-public-safety-2026-11-22",
-      "sort_order": 680
+      "sort_order": 770
     },
     {
       "slug": "mermaid-beach-north-oceanway-draft-designs-2026-11-18",
@@ -1178,7 +1331,7 @@
       "event_date": null,
       "event_end_date": null,
       "external_key": "goldcoast-oceanway-mermaid-north-designs-20261118",
-      "sort_order": 690
+      "sort_order": 780
     },
     {
       "slug": "the-spit-south-beach-closure-erosion-2026",
@@ -1195,7 +1348,7 @@
       "event_date": null,
       "event_end_date": null,
       "external_key": "gold-coast-spit-south-erosion-closure-2026",
-      "sort_order": 700
+      "sort_order": 790
     },
     {
       "slug": "the-spit-north-beach-closure-erosion-2026",
@@ -1212,7 +1365,7 @@
       "event_date": null,
       "event_end_date": null,
       "external_key": "costacams-the-spit-north-beach-closure-erosion-2026",
-      "sort_order": 710
+      "sort_order": 800
     },
     {
       "slug": "gold-coast-night-surfing-lights-proposal-2026-11-02",
@@ -1229,7 +1382,7 @@
       "event_date": null,
       "event_end_date": null,
       "external_key": "abc-gold-coast-20261102-night-surfing-lights",
-      "sort_order": 720
+      "sort_order": 810
     },
     {
       "slug": "gold-coast-beach-nourishment-dredging-2026-10-08",
@@ -1246,7 +1399,7 @@
       "event_date": null,
       "event_end_date": null,
       "external_key": "goldcoast-council-dredge-update-20261008",
-      "sort_order": 730
+      "sort_order": 820
     }
   ],
   "shark_alerts": [
