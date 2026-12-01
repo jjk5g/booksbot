@@ -1,0 +1,2 @@
+# Solar Portfolio Monitor
+Independent public-data prototype. PHP 8.1+, PDO SQLite, curl, ZipArchive. Deploy into a dedicated /solar directory; the private SQLite file is created outside the document root. Run collector.php live, daily, weather by cron. All figures are public-data estimates, not commercial settlement or official corporate reporting. No credentials.
