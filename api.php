@@ -3,6 +3,8 @@ declare(strict_types=1);
 require __DIR__.'/common.php';
 try{
 $d=db();$action=$_GET['action']??'snapshot';$days=(int)($_GET['days']??1);if(!in_array($days,[1,7,30,90,365],true))$days=1;
+$regionalSolar=[];foreach(REGIONS as $reg){$run=first($d,'SELECT MAX(run) AS r FROM regional_solar_availability WHERE region=?',[$reg])['r']??null;if($run)$regionalSolar[$reg]=q($d,'SELECT run,ts,availability FROM regional_solar_availability WHERE region=? AND run=? ORDER BY ts',[$reg,$run]);}
+if($action==='regional')jsonout(['source'=>'AEMO P5MIN_REGIONSOLUTION / SS_SOLAR_AVAILABILITY','regions'=>$regionalSolar,'asof_utc'=>utc()]);
 $selected=(string)($_GET['plant']??'all');
 $plants=q($d,'SELECT * FROM plants ORDER BY portfolio DESC,name');$portfolio=array_values(array_filter($plants,fn($p)=>$p['portfolio']));
 $latest=first($d,'SELECT MAX(ts) AS ts FROM scada')['ts']??null;$age=age($latest);
@@ -48,7 +50,7 @@ $bucket=$days===1?'substr(s.ts,1,16)':($days<=7?'substr(s.ts,1,13)':'substr(s.ts
 $history=q($d,'SELECT '.$bucket.' AS ts,p.name,p.duid,AVG(s.mw) AS mw,SUM(s.mw)/12.0 AS mwh,COUNT(*) AS intervals FROM scada s JOIN plants p ON p.duid=s.duid WHERE s.ts>=? AND '.$where.' GROUP BY ts,p.duid ORDER BY ts',$args);
 $market=q($d,'SELECT region,ts,rrp,demand FROM market WHERE region IN ("NSW1","QLD1") AND ts>=? AND rrp IS NOT NULL ORDER BY ts',[$cut]);if($days>7)$market=q($d,'SELECT region,substr(ts,1,10) AS ts,AVG(rrp) AS rrp,AVG(demand) AS demand FROM market WHERE region IN ("NSW1","QLD1") AND ts>=? AND rrp IS NOT NULL GROUP BY region,substr(ts,1,10) ORDER BY ts',[$cut]);
 $forecast=[];foreach(['NSW1','QLD1'] as $reg){$run=first($d,'SELECT MAX(run) AS r FROM forecasts WHERE region=?',[$reg])['r']??null;if($run)$forecast[$reg]=q($d,'SELECT run,ts,rrp FROM forecasts WHERE region=? AND run=? ORDER BY ts',[$reg,$run]);}
-$regionalSolar=[];foreach(REGIONS as $reg){$run=first($d,'SELECT MAX(run) AS r FROM regional_solar WHERE region=?',[$reg])['r']??null;if($run)$regionalSolar[$reg]=q($d,'SELECT run,ts,uigf FROM regional_solar WHERE region=? AND run=? ORDER BY ts',[$reg,$run]);}
+
 $bp=$selected==='all'?[]:[$selected];$bids=q($d,'SELECT b.duid,p.name,b.market_day,b.offer_ts,b.period_from,b.period_to,b.kind,b.prices,b.volumes,b.maxavail,b.reason FROM bids b JOIN plants p ON p.duid=b.duid WHERE '.($selected==='all'?'p.portfolio=1':'p.duid=?').' ORDER BY b.offer_ts DESC,b.kind,b.period_from LIMIT 100',$bp);
 $coverage=q($d,'SELECT source,COUNT(*) AS files,SUM(rows) AS rows,MAX(at) AS last_import FROM imports GROUP BY source');
 jsonout($summary+['selected'=>$selected,'days'=>$days,'peers'=>array_slice($peers,0,10),'catalog_count'=>count($plants),'map'=>$map,'stats'=>$stats,'history'=>$history,'market'=>$market,'forecast'=>$forecast,'regional_solar'=>$regionalSolar,'weather_forecast'=>$weatherSeries,'bids'=>$bids,'sources'=>q($d,'SELECT * FROM status ORDER BY source'),'imports'=>$coverage,'asof_utc'=>utc()]);
