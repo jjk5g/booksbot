@@ -1,5 +1,5 @@
 Options -Indexes
 DirectoryIndex index.html
-<FilesMatch "^(common\.php|collector\.php)$">
+<FilesMatch "^(common\.php|collector\.php|satellite-collect\.php)$">
   Require all denied
 </FilesMatch>

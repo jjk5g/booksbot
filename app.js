@@ -12,6 +12,7 @@ function chart(id,series,suffix){
 }
 function groups(rows,key,x,y){const g={};rows.forEach(r=>{(g[r[key]]??=[]).push({x:r[x],y:r[y]===null||r[y]===undefined?null:Number(r[y])});});return Object.entries(g).map(([name,points])=>({name,points}));}
 function render(d){
+ if(window.updateSky){try{window.updateSky(d)}catch(e){console.error('Sky views',e)}}
  if(d.map&&window.renderPortfolioMap){try{window.renderPortfolioMap(d.map,d.selected);}catch(e){console.error('Portfolio map:',e);}}
  $('status').className='pill '+d.status;$('status').textContent=d.status.replace('_',' ');$('time').textContent=d.timestamp_aest?d.timestamp_aest+' AEST · '+d.age_min+' min ago':'No SCADA interval received';
  $('notice').textContent=d.status==='live'?'Live public SCADA data · '+d.coverage+'/'+d.total_plants+' portfolio sites reporting.':'Data '+d.status.replace('_',' ')+'. '+d.coverage+'/'+d.total_plants+' sites at latest interval. Check source health below.';

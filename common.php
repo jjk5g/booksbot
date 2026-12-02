@@ -18,6 +18,7 @@ function db():PDO {
   CREATE TABLE IF NOT EXISTS market(region TEXT,ts TEXT,rrp REAL,demand REAL,PRIMARY KEY(region,ts));
   CREATE TABLE IF NOT EXISTS dispatch(duid TEXT,ts TEXT,target REAL,availability REAL,initial REAL,cap INTEGER,PRIMARY KEY(duid,ts));
   CREATE TABLE IF NOT EXISTS forecasts(region TEXT,run TEXT,ts TEXT,rrp REAL,PRIMARY KEY(region,run,ts));
+  CREATE TABLE IF NOT EXISTS regional_solar(region TEXT,run TEXT,ts TEXT,uigf REAL,PRIMARY KEY(region,run,ts));
   CREATE TABLE IF NOT EXISTS bids(duid TEXT,market_day TEXT,offer_ts TEXT,period_from INTEGER,period_to INTEGER,kind TEXT,prices TEXT,volumes TEXT,maxavail REAL,reason TEXT,raw TEXT,PRIMARY KEY(duid,market_day,offer_ts,period_from,kind));
   CREATE TABLE IF NOT EXISTS weather(duid TEXT,issued TEXT,valid TEXT,cloud REAL,temp REAL,wind REAL,humidity REAL,rain REAL,PRIMARY KEY(duid,issued,valid));
   CREATE TABLE IF NOT EXISTS weather_cache(duid TEXT PRIMARY KEY,expires INTEGER,modified TEXT);
