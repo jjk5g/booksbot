@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="color-scheme" content="dark"><title>METLEN | Office Solar Monitor</title><link rel="stylesheet" href="style.css?v=map1"><link rel="stylesheet" href="map.css?v=map1"><link rel="stylesheet" href="office.css?v=1"></head>
+<body class="wallboard">
+<div class="wb-shell">
+<header class="wb-header"><div class="wb-brand"><div class="wb-mark" aria-hidden="true"><svg viewBox="0 0 36 36"><circle cx="18" cy="18" r="6" fill="currentColor"/><path d="M18 3v6m0 18v6M3 18h6m18 0h6M7.4 7.4l4.2 4.2m12.8 12.8 4.2 4.2M28.6 7.4l-4.2 4.2M11.6 24.4l-4.2 4.2" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></div><div><div class="wb-eyebrow">ENERGY INTELLIGENCE / AUSTRALIA</div><h1>Solar portfolio <span>METLEN</span></h1><div class="wb-proto">Independent public-data prototype</div></div></div>
+<div class="wb-clockbox"><span class="wb-caption">NEM MARKET CLOCK · AEST</span><strong id="wbClock">—</strong><span id="wbDate">—</span></div>
+<div class="wb-connection"><div class="wb-connect-line"><i id="wbDot"></i><b id="wbState">CONNECTING</b><span id="wbAge">Awaiting data</span></div><div><span>Last SCADA:</span> <b id="wbSourceTime">—</b></div><div><span>Dashboard synced:</span> <b id="wbFetchTime">—</b></div></div>
+<div class="wb-actions"><button id="wbPause" aria-label="Pause automatic rotation" type="button" title="Pause rotation">Ⅱ</button><button id="wbFull" aria-label="Toggle full screen" type="button" title="Full screen">⛶</button><a href="index.html" title="Return to full dashboard" aria-label="Return to dashboard">↗</a></div>
+</header>
+<main class="wb-main"><div class="wb-slidehead"><div><div id="wbSection" class="wb-eyebrow">01 / PORTFOLIO</div><h2 id="wbTitle">Portfolio at a glance</h2><p id="wbSubtitle">Seven solar farms · latest AEMO interval</p></div><div id="wbTag" class="wb-tag">SCADA · 5 MIN</div></div>
+<div class="wb-stage">
+<section class="wb-screen active" id="wb-overview" aria-label="Portfolio overview"><div class="wb-loading">Connecting to the public-data database…</div></section>
+<section class="wb-screen wb-map" id="wb-map" aria-label="Australia portfolio map" hidden><section id="portfolioMap" class="panel geo-panel" aria-labelledby="mapTitle">
+ <div class="geo-heading"><div><div class="eyebrow">PORTFOLIO GEOGRAPHY</div><h2 id="mapTitle">Australia · Solar intelligence</h2><p>Live power, recent averages and regional conditions</p></div><div id="mapUpdated" class="geo-update">Awaiting data</div></div>
+ <div class="geo-tools">
+  <div class="geo-segment" role="group" aria-label="Map metric"><button type="button" data-map-metric="live" aria-pressed="true">Live MW</button><button type="button" data-map-metric="avg" aria-pressed="false">2h average</button><button type="button" data-map-metric="cloud" aria-pressed="false">Cloud cover</button></div>
+  <div class="geo-segment" role="group" aria-label="Map layer"><button type="button" data-map-layer="portfolio" aria-pressed="true">METLEN</button><button type="button" data-map-layer="peers" aria-pressed="false">+ Nearby 10</button></div>
+  <div class="geo-segment" role="group" aria-label="Map extent"><button type="button" data-map-extent="all" aria-pressed="true">Australia</button><button type="button" data-map-extent="east" aria-pressed="false">East coast</button></div>
+ </div>
+ <div class="geo-grid"><div class="geo-visual"><div id="mapCanvas" class="geo-canvas"><div class="empty">Loading the solar farm map…</div></div>
+ <div id="mapLegend" class="geo-legend"><span><i class="geo-dot portfolio"></i>METLEN</span><span><i class="geo-dot peer"></i>Nearby solar</span><span><i class="geo-dot unavailable"></i>No data</span></div>
+ <div class="geo-foot">Schematic geography · approximate site coordinates · SCADA power, not metered net exports. Markers may be offset slightly for readability.</div>
+ </div><aside class="geo-side"><div id="mapDetail" class="geo-detail" aria-live="polite"></div><div class="geo-ranking"><div class="geo-rank-head"><h3>Site comparison</h3><span id="mapRankLabel">Live MW</span></div><div id="mapRanking"></div></div></aside></div>
+ <div class="geo-bottom"><span id="mapCoverage">2h coverage: 24 possible five-minute readings per plant.</span><span>Source: AEMO / MET Norway · auto-refresh every minute</span></div>
+</section></section>
+<section class="wb-screen" id="wb-generation" aria-label="Two hour generation" hidden></section>
+<section class="wb-screen" id="wb-market" aria-label="Market prices" hidden></section>
+<section class="wb-screen" id="wb-weather" aria-label="Weather and clouds" hidden></section>
+<section class="wb-screen" id="wb-nearby" aria-label="Nearby solar farms" hidden></section>
+<section class="wb-screen" id="wb-revenue" aria-label="Revenue and offers" hidden></section>
+<section class="wb-screen" id="wb-health" aria-label="Source health" hidden></section>
+</div></main>
+<footer class="wb-footer"><div class="wb-footer-head"><div class="wb-now"><span>NOW SHOWING</span> <b id="wbIndex">01 / 08</b> <strong id="wbNow">Overview</strong></div><div class="wb-next"><span>NEXT</span> <strong id="wbNext">Australia map</strong> <b id="wbCountdown">20s</b></div><div class="wb-loop"><span id="wbLoop">Loop 02:40</span> <button id="wbPrevious" type="button" title="Previous screen" aria-label="Previous screen">‹</button><button id="wbForward" type="button" title="Next screen" aria-label="Next screen">›</button></div></div><nav id="wbTrack" class="wb-track" aria-label="Office display sequence"></nav><div class="wb-footnote"><span>Source: AEMO NEMWeb · MET Norway (CC BY 4.0) · SCADA power is not necessarily metered net exports</span><span id="wbPoll">Automatic data refresh every 60s</span></div></footer></div>
+<select id="plant" hidden aria-hidden="true"><option value="all">All</option></select><div id="genChart" hidden></div>
+<script src="map.js?v=map1"></script><script src="office.js?v=1"></script></body></html>
