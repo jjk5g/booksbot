@@ -3,3 +3,7 @@ DirectoryIndex index.html
 <FilesMatch "^(common\.php|collector\.php|satellite-collect\.php)$">
   Require all denied
 </FilesMatch>
+
+<FilesMatch "^(cloud-motion|cloud-motion-run)\.php$">
+  Require all denied
+</FilesMatch>

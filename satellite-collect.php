@@ -31,4 +31,5 @@ ksort($frames);$frames=array_values(array_slice($frames,-37,null,true));$last=$f
 $m=['checked'=>time(),'newest_slot'=>$last['slot']??null,'frames'=>$frames,'downloaded'=>$downloaded,'errors'=>array_slice($errors,0,5),'status'=>!$last?'unavailable':(time()-$last['slot']>5400?'stale':'available')];
 atomic($dir.'/manifest.json',json_encode($m,JSON_THROW_ON_ERROR|JSON_UNESCAPED_SLASHES));$keep=array_fill_keys(array_column($frames,'id'),true);
 foreach(glob($dir.'/????????????.jpg')?:[] as $p)if(!isset($keep[basename($p,'.jpg')]))@unlink($p);
+try{require_once __DIR__.'/cloud-motion.php';$motion=cmRun($dir,$m,q(db(),'SELECT duid,name,lat,lon FROM plants WHERE portfolio=1 ORDER BY name'));echo 'Motion '.$motion['status'].'; '.count($motion['sites']).' sites'.PHP_EOL;}catch(Throwable $e){echo 'Motion unavailable: '.$e->getMessage().PHP_EOL;}
 echo 'Satellite '.$m['status'].': '.count($frames).' frames; '.$downloaded.' new; '.implode(' | ',$m['errors']).PHP_EOL;

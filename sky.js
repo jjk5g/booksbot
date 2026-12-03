@@ -30,7 +30,7 @@ function buttons(){document.querySelectorAll('[data-sky-mode]').forEach(b=>b.set
 function drawSky(){
  const c=el('skyCanvas');if(!c)return;const ps=plants(),frames=manifest?.frames||[],base=forecastBase(),t=base+hour*3600000;buttons();
  if(mode==='observed'&&frames.length){frame=clip(frame,0,frames.length-1);const f=frames[frame];const token=++renderToken;
-  if(!obsImage||!c.contains(obsImage)){c.replaceChildren();obsImage=document.createElement('img');obsImage.alt='Himawari-9 infrared observation of Australia, original timestamp retained';c.append(obsImage);}
+  if(!obsImage||!c.contains(obsImage)){c.replaceChildren();obsImage=document.createElement('img');obsImage.alt='Himawari-9 infrared observation of Australia, original timestamp retained';c.append(obsImage);obsImage.onload=()=>{if(mode==='observed'&&frames.length)window.renderCloudArrival?.(data,manifest,manifest.frames[frame],mode)};}
   const p=preloads.get(f.url);if(p?.complete&&p.naturalWidth){obsImage.src=p.src;}else{const im=p||new Image();preloads.set(f.url,im);im.onload=()=>{if(token===renderToken&&mode==='observed')obsImage.src=im.src};im.onerror=()=>{if(token===renderToken)skyStatus('Frame unavailable','Waiting for the next cached image',true)};im.src=f.url;}
   el('skyRange').max=frames.length-1;el('skyRange').value=frame;el('skyTime').textContent=time(Date.parse(f.slot_utc));el('skyRangeLabels').innerHTML='<span>'+esc(time(Date.parse(frames[0].slot_utc)))+'</span><span>'+esc(time(Date.parse(frames[frames.length-1].slot_utc)))+'</span>';
   const latest=Date.parse(manifest.latest_slot_utc);skyStatus(manifest.status==='stale'?'Satellite sequence stale':'Observed satellite sequence',frames.length+' cached frames · newest '+time(latest)+' · '+age(latest)+' min old',manifest.status==='stale');
@@ -42,6 +42,7 @@ function drawSky(){
   el('skyCredit').innerHTML='Weather data: <a href="https://api.met.no/" target="_blank" rel="noopener">MET Norway</a> · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> · hourly forecasts interpolated locally.';
   el('skySites').innerHTML=table(['Site','Cloud','Live MW'],ps.map((p,i)=>[esc((i+1)+'. '+p.name),'<span class="sky-green">'+fmt(vs[i],0)+(has(vs[i])?'%':'')+'</span>',fmt(p.mw)]));el('skyNote').textContent='Points represent each plant only. The map does not claim a continuous forecast cloud field or predict individual cloud tracks.';
  }
+ window.renderCloudArrival?.(data,manifest,mode==='observed'&&frames.length?frames[frame]:null,mode);
 }
 function drawOutlook(){
  if(!data||!el('outlookMap'))return;const ps=plants(),origin=aest(data.timestamp_aest),target=origin+horizon*60000,results=ps.map(p=>predict(p,horizon)),v=results.map(r=>r.mw);buttons();
